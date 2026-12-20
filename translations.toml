@@ -3506,6 +3506,10 @@ ro = "Navbar & footer"
 en = "Donations"
 ro = "Donații"
 
+[settings.group.accounts]
+en = "Accounts"
+ro = "Conturi"
+
 [settings.group.restricted_languages]
 en = "Restricted languages"
 ro = "Limbaje restricționate"

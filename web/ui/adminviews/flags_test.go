@@ -46,8 +46,6 @@ var waitingForGroup = []string{
 	"feature.frontend.sentry_dsn",
 	"feature.frontend.view_other_profiles",
 	"feature.pastes.enabled",
-	"feature.platform.signup",
-	"feature.username_changes.enabled",
 	"frontend.default_language",
 	"frontend.donation.bmac_webhook_secret",
 	"frontend.problem_statistics",

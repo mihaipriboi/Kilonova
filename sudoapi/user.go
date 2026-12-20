@@ -283,8 +283,8 @@ func (s *BaseAPI) GenerateUser(ctx context.Context, uname, pwd, lang string, the
 	}
 
 	if email == nil {
-		// Dummy email
-		email = new(fmt.Sprintf("email_%s@kilonova.ro", uname))
+		// Placeholder email
+		email = new(generatedEmail(uname, flags.GeneratedEmailDomain.Of(s.flagset)))
 	}
 
 	dName := ""
@@ -304,6 +304,11 @@ func (s *BaseAPI) GenerateUser(ctx context.Context, uname, pwd, lang string, the
 	}
 
 	return userFull, err
+}
+
+// generatedEmail is the placeholder address of a generated account created without one.
+func generatedEmail(uname, domain string) string {
+	return fmt.Sprintf("email_%s@%s", uname, domain)
 }
 
 // Basically [a-zA-Z0-9] but exclude i/I/l/L and 0/o/O since they may be easily mistaken

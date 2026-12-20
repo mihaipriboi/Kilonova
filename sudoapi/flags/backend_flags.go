@@ -11,6 +11,9 @@ var (
 	EmailBranding = config.GenFlag("admin.mailer.branding", "Kilonova", "Branding to use at the end of emails")
 
 	SignupEnabled = config.GenFlag("feature.platform.signup", true, "Manual signup")
+	// GeneratedEmailDomain is a reserved domain such as "local.invalid" on an instance that
+	// must not hand out addresses at a real one: .invalid can never receive mail (RFC 2606).
+	GeneratedEmailDomain = config.GenFlag("behavior.users.generated_email_domain", "kilonova.ro", "Domain of the placeholder email given to generated accounts without one")
 )
 
 // DB

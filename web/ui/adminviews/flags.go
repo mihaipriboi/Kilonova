@@ -191,6 +191,11 @@ var settingsGroups = []settingsGroup{
 		"frontend.donation.stripe_payment_link",
 		"frontend.donation.stripe_publishable_key",
 	}},
+	{"settings.group.accounts", []string{
+		"feature.platform.signup",
+		"feature.username_changes.enabled",
+		"behavior.users.generated_email_domain",
+	}},
 	{"settings.group.restricted_languages", []string{
 		"behavior.submissions.restricted_languages",
 		"behavior.submissions.restricted_language_users",
